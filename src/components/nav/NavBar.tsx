@@ -27,7 +27,7 @@ export const NavBar = () => {
        <a className="mr-5 hover:text-gray-900"><NavLink to="/">Home</NavLink></a>
       <a className="mr-5 hover:text-gray-900"><NavLink to="/about">About</NavLink></a>
       <a className="mr-5 hover:text-gray-900"><NavLink to="/contact">Contact Us</NavLink></a>
-      <a className="mr-5 hover:text-gray-900"><NavLink to="/dashboard">Dashboard</NavLink></a>
+      <a className="mr-5 hover:text-gray-900"><NavLink to="/user">Dashboard</NavLink></a>
     </nav>
     <div className="flex justify-end-safe">
     {/* <button className="flex text-blue-400 bg-white border-0 py-1 px-3 focus:outline-none hover:bg-gray-200 rounded text-base mt-4 md:mt-0 "><a className="mr-5 hover:text-gray-900"><NavLink to="/register">Register</NavLink></a> */}

@@ -8,6 +8,7 @@ import { ContactUs } from './components/ContactUs'
 import { Register } from './components/authorisation/Register'
 import { Error } from './components/Error'
 import { Login } from './components/authorisation/Login'
+import User from './components/User'
 
 // import { Verification } from './components/authorisation/Verification'
 function App() {
@@ -41,7 +42,13 @@ function App() {
       path:'\login',
       element: <Login/>
   
-    }
+    },   
+    
+    {
+      path:'/user',
+      element: <User/>
+    
+    },
 // {
 //       path:'\Verify',
 //       element: <Verification/>
